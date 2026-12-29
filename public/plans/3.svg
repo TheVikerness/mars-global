@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 -9 644 423" stroke-linejoin="round">
+  <defs>
+    <pattern id="oak" width="121" height="24" patternUnits="userSpaceOnUse"><rect width="121" height="24" fill="#f8f5ed"/><path d="M0 0H121M0 12H121M26 0V12M86 12V24" fill="none" stroke="#eae5dc" stroke-width=".55"/></pattern>
+    <pattern id="tile" width="17" height="17" patternUnits="userSpaceOnUse"><rect width="17" height="17" fill="#e3edf0"/><path d="M0 17V0H17" fill="none" stroke="#c6d6dc" stroke-width="1.6"/></pattern>
+    <pattern id="deck" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#eef2f2"/><path d="M0 18V0H18" fill="none" stroke="#ccd7db" stroke-width="1.6"/></pattern>
+    <g id="sidechair" fill="#fffdf9" stroke="#89857f" stroke-width="1.45"><rect x="-17" y="-15" width="34" height="30" fill="#fffcf8" rx="7"/><path d="M-17 6V-6Q-17 -15 -8 -15H8Q17 -15 17 -6V6H12V-5Q12 -9 8 -9H-8Q-12 -9 -12 -5V6Z" fill="#e7dfd5"/></g>
+    <g id="leaf" fill="none" stroke="#708569" stroke-width="1"><circle cx="0" cy="0" r="11" fill="#ebeae1" /><g transform="translate(0 0)"><path d="M0 0Q-6 -5 -2 -14Q5 -10 0 0Z" fill="#d0d9be"/></g><g transform="translate(0 0) rotate(40)"><path d="M0 0Q-6 -5 -2 -14Q5 -10 0 0Z" fill="#b3c1a6"/></g><g transform="translate(0 0) rotate(80)"><path d="M0 0Q-6 -5 -2 -14Q5 -10 0 0Z" fill="#d0d9be"/></g><g transform="translate(0 0) rotate(120)"><path d="M0 0Q-6 -5 -2 -14Q5 -10 0 0Z" fill="#b3c1a6"/></g><g transform="translate(0 0) rotate(160)"><path d="M0 0Q-6 -5 -2 -14Q5 -10 0 0Z" fill="#d0d9be"/></g><g transform="translate(0 0) rotate(200)"><path d="M0 0Q-6 -5 -2 -14Q5 -10 0 0Z" fill="#b3c1a6"/></g><g transform="translate(0 0) rotate(240)"><path d="M0 0Q-6 -5 -2 -14Q5 -10 0 0Z" fill="#d0d9be"/></g><g transform="translate(0 0) rotate(280)"><path d="M0 0Q-6 -5 -2 -14Q5 -10 0 0Z" fill="#b3c1a6"/></g><g transform="translate(0 0) rotate(320)"><path d="M0 0Q-6 -5 -2 -14Q5 -10 0 0Z" fill="#d0d9be"/></g><circle cx="0" cy="0" r="3" fill="#bac7ae" /></g>
+    <g id="range" fill="#fffdf9" stroke="#89857f" stroke-width="1.45"><rect x="-14" y="-13" width="28" height="26" fill="#f0eeeb" rx="2"/><circle cx="-6" cy="-6" r="4" fill="none" /><circle cx="6" cy="-6" r="5" fill="none" /><circle cx="-6" cy="6" r="5" fill="none" /><circle cx="6" cy="6" r="3.5" fill="none" /></g>
+    <g id="sink" fill="#fffdf9" stroke="#809199" stroke-width="1.45"><rect x="-17" y="-13" width="34" height="26" fill="#fff" rx="3"/><rect x="-14" y="-10" width="28" height="20" fill="#f7fafb" rx="3"/><circle cx="0" cy="2" r="1" fill="none" /><rect x="-1" y="-14" width="2" height="8" fill="#fff"/></g>
+    <g id="fridge" fill="#fffdf9" stroke="#89857f" stroke-width="1.45"><rect x="-16" y="-15" width="32" height="30" fill="#fcfcfb"/><path d="M-16 11H16M6 11V15M-10 13H-1" /></g>
+    <g id="seat" fill="#fffdf9" stroke="#89857f" stroke-width="1.45"><rect x="-12" y="-11" width="24" height="22" fill="#fffdfa" rx="5"/><rect x="-12" y="-12" width="24" height="5" fill="#e7dfd5" rx="2"/></g>
+    <g id="coffee" fill="#fffdf9" stroke="#89857f" stroke-width="1.45"><circle cx="0" cy="0" r="22" fill="#fffcf8" /><circle cx="20" cy="12" r="12" fill="#dcd2c3" /><g transform="translate(-6 -5) rotate(13)"><rect x="-5" y="-7" width="10" height="14" fill="#e8e2dc"/></g></g>
+    <g id="armchair" fill="#fffdf9" stroke="#89857f" stroke-width="1.45"><rect x="-21" y="-21" width="42" height="42" fill="#fffcf8" rx="6"/><rect x="-14" y="-11" width="28" height="32" fill="#fffdf9" rx="4"/><rect x="-19" y="-21" width="38" height="11" fill="#f8f6f1" rx="4"/></g>
+    <g id="bed" fill="#fffdf9" stroke="#89857f" stroke-width="1.45"><rect x="-42" y="0" width="84" height="105" fill="#e2d9cf" rx="2"/><rect x="-40" y="6" width="80" height="97" fill="#fffefa" rx="2"/><g transform="translate(-19 19) rotate(-5)"><rect x="-17" y="-10" width="34" height="20" fill="#fff" rx="3"/></g><g transform="translate(19 19) rotate(4)"><rect x="-17" y="-10" width="34" height="20" fill="#fff" rx="3"/></g><rect x="-41" y="33" width="82" height="70" fill="#faf8f3" rx="2"/><path d="M-41 44H41M-19 33L-24 44M-41 80H41M-41 92H41" fill="none"/><rect x="-41" y="81" width="82" height="11" fill="#ded8cc"/></g>
+    <g id="stand" fill="#fffdf9" stroke="#89857f" stroke-width="1.45"><rect x="-10" y="-10" width="20" height="20" fill="#f1eae1" rx="1"/><circle cx="0" cy="0" r="5" fill="#fffdf9" /></g>
+    <g id="desk" fill="#fffdf9" stroke="#89857f" stroke-width="1.45"><rect x="-30" y="0" width="60" height="26" fill="#fffdfa"/><rect x="-16" y="4" width="32" height="4" fill="#d7d9d8" rx="1"/><rect x="-11" y="14" width="22" height="6" fill="#f0eeeb" rx="1"/><rect x="17" y="14" width="4" height="6" fill="#f0eeeb" rx="2"/></g>
+    <g id="tub" fill="#fffdf9" stroke="#809199" stroke-width="1.45"><rect x="0" y="0" width="86" height="36" fill="#fff" rx="1"/><rect x="4" y="4" width="78" height="28" fill="#f7fbfb" rx="10"/><circle cx="13" cy="18" r="2" fill="none" /><rect x="0" y="17" width="7" height="2" fill="#fff"/></g>
+    <g id="toilet" fill="#fffdf9" stroke="#809199" stroke-width="1.45"><path d="M-10 2H10V20A10 10 0 0 1 -10 20Z" /><rect x="-11" y="0" width="22" height="8" fill="#f8fafa" rx="2"/><rect x="-7" y="11" width="14" height="16" fill="#fff" rx="7"/></g>
+  </defs>
+  <g>
+    <path d="M0 0H290V40H371V0H565V405H0Z" fill="url(#oak)"/>
+    <rect x="165" y="0" width="125" height="149" fill="url(#tile)"/>
+    <rect x="259" y="264" width="104" height="141" fill="url(#tile)"/>
+    <path d="M0 131H-65V351A35 35 0 0 0 -30 386H0" fill="url(#deck)"/>
+    <rect x="63" y="244" width="168" height="136" fill="#ebe5db" rx="1"/><rect x="67" y="248" width="160" height="128" fill="none" rx="1" stroke="#f8f5ef" stroke-width="1.5"/>
+    <rect x="413" y="9" width="125" height="122" fill="#ebe5db" rx="1"/><rect x="417" y="13" width="117" height="114" fill="none" rx="1" stroke="#f8f5ef" stroke-width="1.5"/>
+    <rect x="418" y="237" width="138" height="107" fill="#ebe5db" rx="1"/><rect x="422" y="241" width="130" height="99" fill="none" rx="1" stroke="#f8f5ef" stroke-width="1.5"/>
+  </g>
+  <g>
+    <use href="#sidechair" transform="translate(-33 182) rotate(-52)"/>
+    <use href="#sidechair" transform="translate(-33 259) rotate(-115)"/>
+    <circle cx="-34" cy="220" r="16" fill="#fffefa" stroke="#89857f" stroke-width="1.5"/>
+    <use href="#leaf" transform="translate(-30 350) scale(1.25)"/>
+    <g transform="translate(8 8)"><g fill="none" stroke="#89857f" stroke-width="1.45"><rect x="0" y="0" width="152" height="30" fill="#fffefa"/><path d="M0 27H152" /><path d="M30.4 0v30" stroke-width="1" stroke="#c4c2bc"/><path d="M60.8 0v30" stroke-width="1" stroke="#c4c2bc"/><path d="M91.2 0v30" stroke-width="1" stroke="#c4c2bc"/><path d="M121.6 0v30" stroke-width="1" stroke="#c4c2bc"/></g></g>
+    <g transform="translate(8 128) rotate(-90)"><g fill="none" stroke="#89857f" stroke-width="1.45"><rect x="0" y="0" width="90" height="30" fill="#fffefa"/><path d="M0 27H90" /><path d="M30 0v30" stroke-width="1" stroke="#c4c2bc"/><path d="M60 0v30" stroke-width="1" stroke="#c4c2bc"/></g></g>
+    <use href="#range" transform="translate(94 23)"/>
+    <use href="#sink" transform="translate(23 83) rotate(-90)"/>
+    <use href="#fridge" transform="translate(144 23)"/>
+    <use href="#seat" transform="translate(83.5 137)"/>
+    <use href="#seat" transform="translate(122.5 137)"/>
+    <use href="#seat" transform="translate(58 164) rotate(-90)"/>
+    <use href="#seat" transform="translate(83.5 191) rotate(180)"/>
+    <use href="#seat" transform="translate(122.5 191) rotate(180)"/>
+    <use href="#seat" transform="translate(148 164) rotate(90)"/>
+    <g transform="translate(103 164)"><rect x="-39" y="-21" width="78" height="42" fill="#fffdf9" rx="4" stroke="#89857f" stroke-width="1.5"/></g>
+    <use href="#leaf" transform="translate(103 164) scale(0.48)"/>
+    <g transform="translate(94 308) rotate(-90)"><g fill="none" stroke="#89857f" stroke-width="1.45"><rect x="-66" y="-23" width="132" height="46" fill="#f2ede6" rx="4"/><rect x="-60" y="-13" width="40" height="36" fill="#fffdf9" rx="3"/><rect x="-20" y="-13" width="40" height="36" fill="#fffdf9" rx="3"/><rect x="20" y="-13" width="40" height="36" fill="#fffdf9" rx="3"/><rect x="-62" y="-23" width="124" height="11" fill="#fcf9f4" rx="3"/><g transform="translate(-49 -2) rotate(-12)"><rect x="-9" y="-9" width="18" height="18" fill="#ede5db" rx="3"/></g><g transform="translate(49 -2) rotate(16)"><rect x="-8" y="-8" width="16" height="16" fill="#faf7f3" rx="3"/></g></g></g>
+    <g transform="translate(255 329) rotate(90)"><g fill="none" stroke="#89857f" stroke-width="1.45"><rect x="-49" y="0" width="98" height="14" fill="#e9e3d9" rx="1"/><rect x="-37.24" y="5" width="74.48" height="3" fill="#636768" rx="1"/><path d="M-8 9H8" /></g></g>
+    <use href="#coffee" transform="translate(175 313) rotate(-32)"/>
+    <use href="#armchair" transform="translate(214 245) rotate(35)"/>
+    <use href="#leaf" transform="translate(217 378) scale(1.2)"/>
+    <use href="#leaf" transform="translate(29 374)"/>
+    <use href="#bed" transform="translate(475 8)"/>
+    <use href="#stand" transform="translate(421 18)"/>
+    <use href="#stand" transform="translate(529 18)"/>
+    <g transform="translate(557 189) rotate(180)"><g fill="none" stroke="#89857f" stroke-width="1.45"><rect x="0" y="0" width="127" height="30" fill="#f6f2ea"/><path d="M0 0v27l31.75 -27v27l-31.75 -27" stroke-width=".95" stroke="#aaa69c"/><path d="M31.75 0v27l31.75 -27v27l-31.75 -27" stroke-width=".95" stroke="#aaa69c"/><path d="M63.5 0v27l31.75 -27v27l-31.75 -27" stroke-width=".95" stroke="#aaa69c"/><path d="M95.25 0v27l31.75 -27v27l-31.75 -27" stroke-width=".95" stroke="#aaa69c"/><path d="M0 27H127" /></g></g>
+    <g transform="translate(375 92) rotate(-90)"><g fill="none" stroke="#89857f" stroke-width="1.45"><rect x="0" y="0" width="84" height="30" fill="#f6f2ea"/><path d="M0 0v27l28 -27v27l-28 -27" stroke-width=".95" stroke="#aaa69c"/><path d="M28 0v27l28 -27v27l-28 -27" stroke-width=".95" stroke="#aaa69c"/><path d="M56 0v27l28 -27v27l-28 -27" stroke-width=".95" stroke="#aaa69c"/><path d="M0 27H84" /></g></g>
+    <use href="#leaf" transform="translate(537 139) scale(0.8)"/>
+    <use href="#bed" transform="translate(557 291) rotate(90)"/>
+    <use href="#stand" transform="translate(547 236)"/>
+    <use href="#stand" transform="translate(547 346)"/>
+    <g transform="translate(367 397) rotate(-90)"><g fill="none" stroke="#89857f" stroke-width="1.45"><rect x="0" y="0" width="115" height="30" fill="#f6f2ea"/><path d="M0 0v27l38.333333333333336 -27v27l-38.333333333333336 -27" stroke-width=".95" stroke="#aaa69c"/><path d="M38.333333333333336 0v27l38.333333333333336 -27v27l-38.333333333333336 -27" stroke-width=".95" stroke="#aaa69c"/><path d="M76.66666666666667 0v27l38.333333333333336 -27v27l-38.333333333333336 -27" stroke-width=".95" stroke="#aaa69c"/><path d="M0 27H115" /></g></g>
+    <use href="#desk" transform="translate(461 397) rotate(180)"/>
+    <use href="#seat" transform="translate(461 364) rotate(180)"/>
+    <use href="#leaf" transform="translate(539 378)"/>
+    <use href="#tub" transform="translate(169 94) rotate(-90)"/>
+    <use href="#toilet" transform="translate(227 8)"/>
+    <g transform="translate(169 145) rotate(-90)"><g fill="none" stroke="#89857f" stroke-width="1.45"><rect x="0" y="0" width="45" height="27" fill="#fffefa"/><path d="M0 24H45" /></g></g>
+    <use href="#sink" transform="translate(182 122) rotate(-90)"/>
+    <g transform="translate(286 41) rotate(180)"><g fill="none" stroke="#89857f" stroke-width="1.45"><rect x="0" y="0" width="36" height="33" fill="#f6f2ea"/><path d="M0 0v30l36 -30v30l-36 -30" stroke-width=".95" stroke="#aaa69c"/><path d="M0 30H36" /></g></g>
+    <g transform="translate(173 153)"><g fill="none" stroke="#89857f" stroke-width="1.45"><rect x="0" y="0" width="112" height="29" fill="#f6f2ea"/><path d="M0 0v26l37.333333333333336 -26v26l-37.333333333333336 -26" stroke-width=".95" stroke="#aaa69c"/><path d="M37.333333333333336 0v26l37.333333333333336 -26v26l-37.333333333333336 -26" stroke-width=".95" stroke="#aaa69c"/><path d="M74.66666666666667 0v26l37.333333333333336 -26v26l-37.333333333333336 -26" stroke-width=".95" stroke="#aaa69c"/><path d="M0 26H112" /></g></g>
+    <g fill="none" stroke="#809199" stroke-width="1.45"><rect x="263" y="345" width="52" height="52" fill="#fff" rx="1"/><rect x="266" y="348" width="46" height="46" fill="#f6fafb" rx="2"/><path d="M267 349l44 44m0 -44l-44 44" fill="none" stroke="#bdc8ca" stroke-width="1"/><circle cx="289" cy="371" r="2" fill="#fff" /></g>
+    <use href="#toilet" transform="translate(337 397) rotate(180)"/>
+    <g transform="translate(263 330) rotate(-90)"><g fill="none" stroke="#89857f" stroke-width="1.45"><rect x="0" y="0" width="61" height="26" fill="#fffefa"/><path d="M0 23H61" /></g></g>
+    <use href="#sink" transform="translate(276 299) rotate(-90)"/>
+  </g>
+  <g>
+    <g transform="translate(308 40)"><path d="M0 48A48 48 0 0 0 48 0" fill="none" stroke="#8a9291" stroke-width="1.5"/><rect x="-1" y="0" width="2" height="48" fill="#efefef" stroke="#656666" stroke-width="1.1"/></g>
+    <g transform="translate(290 136) rotate(90) scale(-1 1)"><path d="M0 42A42 42 0 0 0 42 0" fill="none" stroke="#8a9291" stroke-width="1.5"/><rect x="-1" y="0" width="2" height="42" fill="#efefef" stroke="#656666" stroke-width="1.1"/></g>
+    <g transform="translate(371 169) rotate(-90)"><path d="M0 42A42 42 0 0 0 42 0" fill="none" stroke="#8a9291" stroke-width="1.5"/><rect x="-1" y="0" width="2" height="42" fill="#efefef" stroke="#656666" stroke-width="1.1"/></g>
+    <g transform="translate(363 205) rotate(-90) scale(-1 1)"><path d="M0 42A42 42 0 0 0 42 0" fill="none" stroke="#8a9291" stroke-width="1.5"/><rect x="-1" y="0" width="2" height="42" fill="#efefef" stroke="#656666" stroke-width="1.1"/></g>
+    <g transform="translate(349 264) scale(-1 1)"><path d="M0 42A42 42 0 0 0 42 0" fill="none" stroke="#8a9291" stroke-width="1.5"/><rect x="-1" y="0" width="2" height="42" fill="#efefef" stroke="#656666" stroke-width="1.1"/></g>
+  </g>
+  <g>
+    <path d="M0 131H-65V351A35 35 0 0 0 -30 386H0" fill="none" stroke="#252b2e" stroke-width="3.5"/>
+    <path d="M0 136H-60V350A31 31 0 0 0 -29 381H0" fill="none" stroke="#5e6667" stroke-width="1.8"/>
+    <path d="M0 56V0H290V40H308M356 40H371V0H565V40M565 128V268M565 330V405H510M415 405H199M58 405H0V343M0 171V134" fill="none" stroke="#252b2e" stroke-width="12"/>
+    <path d="M165 0V149H290V136M290 94V40M371 40V127M371 169V193H565M363 193H371M363 193V205M363 247V405M259 405V264H307M349 264H363" fill="none" stroke="#252b2e" stroke-width="7"/>
+  </g>
+  <g>
+    <g transform="translate(0 56) rotate(90)"><g fill="none" stroke="#42545b" stroke-width="1.4"><rect x="0" y="-4" width="78" height="8" fill="#e9f5fb"/><path d="M0 0H78" /><rect x="37.7" y="-4" width="2.6" height="8" fill="#62767f"/><rect x="-1.5" y="-6" width="3" height="12" fill="#38454b"/><rect x="76.5" y="-6" width="3" height="12" fill="#38454b"/></g></g>
+    <g transform="translate(0 171) rotate(90)"><g fill="none" stroke="#42545b" stroke-width="1.4"><rect x="0" y="-4" width="172" height="8" fill="#e9f5fb"/><path d="M0 0H172" /><rect x="41.7" y="-4" width="2.6" height="8" fill="#62767f"/><rect x="84.7" y="-4" width="2.6" height="8" fill="#62767f"/><rect x="127.7" y="-4" width="2.6" height="8" fill="#62767f"/><rect x="-1.5" y="-6" width="3" height="12" fill="#38454b"/><rect x="170.5" y="-6" width="3" height="12" fill="#38454b"/></g></g>
+    <g transform="translate(58 405)"><g fill="none" stroke="#42545b" stroke-width="1.4"><rect x="0" y="-4" width="141" height="8" fill="#e9f5fb"/><path d="M0 0H141" /><rect x="45.7" y="-4" width="2.6" height="8" fill="#62767f"/><rect x="92.7" y="-4" width="2.6" height="8" fill="#62767f"/><rect x="-1.5" y="-6" width="3" height="12" fill="#38454b"/><rect x="139.5" y="-6" width="3" height="12" fill="#38454b"/></g></g>
+    <g transform="translate(415 405)"><g fill="none" stroke="#42545b" stroke-width="1.4"><rect x="0" y="-4" width="95" height="8" fill="#e9f5fb"/><path d="M0 0H95" /><rect x="46.2" y="-4" width="2.6" height="8" fill="#62767f"/><rect x="-1.5" y="-6" width="3" height="12" fill="#38454b"/><rect x="93.5" y="-6" width="3" height="12" fill="#38454b"/></g></g>
+    <g transform="translate(565 40) rotate(90)"><g fill="none" stroke="#42545b" stroke-width="1.4"><rect x="0" y="-4" width="88" height="8" fill="#e9f5fb"/><path d="M0 0H88" /><rect x="42.7" y="-4" width="2.6" height="8" fill="#62767f"/><rect x="-1.5" y="-6" width="3" height="12" fill="#38454b"/><rect x="86.5" y="-6" width="3" height="12" fill="#38454b"/></g></g>
+    <g transform="translate(565 268) rotate(90)"><g fill="none" stroke="#42545b" stroke-width="1.4"><rect x="0" y="-4" width="62" height="8" fill="#e9f5fb"/><path d="M0 0H62" /><rect x="-1.5" y="-6" width="3" height="12" fill="#38454b"/><rect x="60.5" y="-6" width="3" height="12" fill="#38454b"/></g></g>
+  </g>
+</svg>

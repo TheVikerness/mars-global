@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 428">
+ <defs>
+   <pattern id="blocks" width="120" height="88" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+    <rect width="120" height="88" fill="#eeeef2"/>
+    <path d="M0 0H120M0 0V88M37 0V54H120M85 0V32H37M14 29H0M76 54V88" fill="none" stroke="white" stroke-width="6"/>
+    <path d="M45 9H68V24H45ZM84 65H105V81H84ZM92 14H114V45H92ZM6 34H23V77H6Z" fill="#e6e6eb"/>
+   </pattern>
+   <path id="roads" d="M-9 88L750 -5M-10 217L376 169Q434 164 502 127L756 101M83 -5L124 289L193 441M371 -25L418 244L472 479M479 -25L511 135L534 265L528 440M262 -40L288 126L286 155L307 308M-20 343Q80 308 141 302T402 254Q486 236 766 266M457 355L737 340M631 257L642 400L715 418" fill="none"/>
+ </defs>
+ <rect width="740" height="428" fill="url(#blocks)"/>
+ <path fill="#c9e7c7" d="M-6 345Q44 331 125 311L174 430H-4ZM504 0H749V95L526 120ZM338 426L316 330L352 307L391 328L394 440M727 327L648 332L654 389L719 408Z"/>
+ <path fill="#d3eacf" d="M302 71L348 65L363 141L321 148L310 126ZM441 188L495 185L499 210L446 214ZM198 100L228 96L231 134L203 134ZM21 131L66 125L71 173L29 177Z"/>
+ <path d="M181 -20Q168 80 205 175T218 311T233 445" fill="none" stroke="#aad7fc" stroke-width="12"/>
+ <path d="M-7 360L141 322M94 310L133 442M608 0L650 113M499 65L744 38" fill="none" stroke="#fff" opacity=".5" stroke-width="3"/>
+ <use href="#roads" stroke="#e1e2e7" stroke-width="14"/>
+ <use href="#roads" stroke="white" stroke-width="11"/>
+ <path d="M-20 343Q80 308 141 302T402 254Q486 236 766 266" fill="none" stroke="white" stroke-width="19"/>
+ <g font-family="Arial,sans-serif" fill="#747c8d" font-size="15" text-anchor="middle">
+   <rect x="277" y="105" rx="22" width="151" height="46" fill="#175bfa"/>
+   <path d="M341 149L353 162L365 149Z" fill="#175bfa"/>
+   <circle cx="353" cy="183" r="24" fill="#175bfa" opacity=".16"/>
+   <circle cx="353" cy="183" r="11" fill="#175bfa" stroke="#fff" stroke-width="4"/>
+   <text x="352" y="135" font-weight="bold" font-size="21" fill="white">Alma Hills</text>
+ </g>
+</svg>
